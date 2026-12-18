@@ -1,3 +1,13 @@
 spring:
   application:
     name: vuln-guard-mcp
+  ai:
+    mcp:
+      server:
+        name: vuln-guard-mcp
+        version: 0.1.0
+        protocol: streamable
+        instructions: >
+          Tools for checking Java projects for known vulnerabilities.
+        streamable-http:
+          mcp-endpoint: /mcp
