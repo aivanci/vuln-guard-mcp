@@ -11,3 +11,9 @@ spring:
           Tools for checking Java projects for known vulnerabilities.
         streamable-http:
           mcp-endpoint: /mcp
+
+vuln-guard:
+  osv:
+    base-url: https://api.osv.dev
+    connect-timeout: 5s
+    read-timeout: 10s

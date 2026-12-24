@@ -1,0 +1,10 @@
+{
+  "results": [
+    {
+      "vulns": [
+        { "id": "GHSA-ccgv-vj62-xf9h", "modified": "2024-03-15T10:12:00Z" }
+      ]
+    },
+    {}
+  ]
+}

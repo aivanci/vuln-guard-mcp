@@ -1,0 +1,40 @@
+{
+  "id": "GHSA-ccgv-vj62-xf9h",
+  "summary": "Spring Web vulnerable to Open Redirect or Server Side Request Forgery",
+  "details": "Applications that use UriComponentsBuilder to parse an externally provided URL and perform validation checks on the host of the parsed URL may be vulnerable to an open redirect attack or to a SSRF attack if the URL is used after passing validation checks.",
+  "aliases": ["CVE-2024-22243"],
+  "published": "2024-02-23T09:30:31Z",
+  "modified": "2024-03-15T10:12:00Z",
+  "severity": [
+    { "type": "CVSS_V3", "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N" }
+  ],
+  "affected": [
+    {
+      "package": { "ecosystem": "Maven", "name": "org.springframework:spring-web" },
+      "ranges": [
+        { "type": "ECOSYSTEM", "events": [ { "introduced": "6.1.0" }, { "fixed": "6.1.4" } ] }
+      ]
+    },
+    {
+      "package": { "ecosystem": "Maven", "name": "org.springframework:spring-web" },
+      "ranges": [
+        { "type": "ECOSYSTEM", "events": [ { "introduced": "6.0.0" }, { "fixed": "6.0.17" } ] }
+      ]
+    },
+    {
+      "package": { "ecosystem": "Maven", "name": "org.springframework:spring-web" },
+      "ranges": [
+        { "type": "ECOSYSTEM", "events": [ { "introduced": "0" }, { "fixed": "5.3.32" } ] }
+      ]
+    }
+  ],
+  "references": [
+    { "type": "ADVISORY", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-22243" },
+    { "type": "WEB", "url": "https://spring.io/security/cve-2024-22243" }
+  ],
+  "database_specific": {
+    "severity": "HIGH",
+    "cwe_ids": ["CWE-601"],
+    "github_reviewed": true
+  }
+}
