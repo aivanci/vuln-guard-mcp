@@ -17,3 +17,7 @@ vuln-guard:
     base-url: https://api.osv.dev
     connect-timeout: 5s
     read-timeout: 10s
+  adoptium:
+    base-url: https://api.adoptium.net
+    connect-timeout: 5s
+    read-timeout: 10s

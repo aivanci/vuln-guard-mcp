@@ -24,7 +24,7 @@ import static com.github.tomakehurst.wiremock.core.WireMockConfiguration.wireMoc
 
 /**
  * Base for tests that start the real server and call it through the official MCP Java client,
- * the same way an agent would. External APIs (OSV) are faked with one shared WireMock server.
+ * the same way an agent would. External APIs (OSV, Adoptium) are faked with one shared WireMock server.
  */
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
 public abstract class McpIntegrationTest {
@@ -41,6 +41,7 @@ public abstract class McpIntegrationTest {
     @DynamicPropertySource
     static void pointClientsAtWireMock(DynamicPropertyRegistry registry) {
         registry.add("vuln-guard.osv.base-url", FAKE_APIS::baseUrl);
+        registry.add("vuln-guard.adoptium.base-url", FAKE_APIS::baseUrl);
     }
 
     @BeforeEach
