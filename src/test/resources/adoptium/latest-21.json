@@ -1,0 +1,20 @@
+[
+  {
+    "binary": {
+      "architecture": "x64",
+      "image_type": "jdk",
+      "jvm_impl": "hotspot",
+      "os": "linux"
+    },
+    "release_name": "jdk-21.0.6+7",
+    "vendor": "eclipse",
+    "version": {
+      "build": 7,
+      "major": 21,
+      "minor": 0,
+      "openjdk_version": "21.0.6+7-LTS",
+      "security": 6,
+      "semver": "21.0.6+7.0.LTS"
+    }
+  }
+]
